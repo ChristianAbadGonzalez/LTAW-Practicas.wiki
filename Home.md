@@ -16,7 +16,9 @@ Pero cuidado, esto a parte de estar en un servidor publico en esta plataforma de
 Mi consejo y seguramente que también te lo diga tu profesor es que practicando e investigando seguro que aprenderás y te saldrán cosas chulas.  
 ***  
 # Índice
-* Curriculum Vitae (CV)  
+* Curriculum Vitae (CV) 
+* Estudios  
+* Datos de Interés
 * Redes Sociales
 * Dispositivos  
 * Autores  
@@ -26,9 +28,18 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 * Nombre: Christian Abad González
 * Año de Nacimiento: 1998  
 * Dirección: M____L M___O A___O,  Nº_,  CP: 280__  
-* Contacto:  
-> Teléfono: 6****1405  
-> Correo Electrónico: christian.abadgonzalez@gmail.com    
+* Contacto:  Teléfono: 6****1405  Correo Electrónico: christian.abadgonzalez@gmail.com  
+***  
+# Estudios  
+* [Nuestra Señora del Sagrado Corazón de Madrid (2000 - 2014)](https://sagradocorazonfranciscanas.es/)  
+* [Institución La Salle (2014 - 2016)](https://www.institucionlasalle.es/)  
+* [Universidad Politécnica de Madrid (2016 - 2017)](https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&id=ec2b846aef2c6210VgnVCM10000009c7648a____)  
+* [Universidad Rey Juan Carlos de Madrid (2017 - Actual)](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)  
+***  
+# Datos de Interés  
+* Nivel de Español: Nativo  
+* Nivel de Ingles: B2  
+* Permiso de Conducir: B  
 ***  
 # Redes Sociales  
 * Instagram: [@christianabaddj](https://www.instagram.com/christianabaddj/?hl=es)  
