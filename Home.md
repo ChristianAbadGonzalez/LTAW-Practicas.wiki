@@ -23,11 +23,16 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 ***  
 # Curriculum Vitae (CV)
 * Nombre: Christian Abad González
-* Año de Nacimiento: 1998
-* Dirección: M****L M****O A****O,  Nº0X,  CP: 280**
-* Contacto: 6****1405
-
-
+* Año de Nacimiento: 1998  
+* Dirección: M____L M___O A___O,  Nº_,  CP: 280__  
+* Contacto: 6****1405  
+***  
+# Dispositivo
+Con este dispositivo, he estado realizando todas mis prácticas:  
+|    FABRICANTE    |  MODELO  |  MEMORIA RAM  |  PROCESADOR  |  TARJETA GRÁFICA  |
+|------------------|----------|---------------|--------------|-------------------|
+|       ASUS       |  VivoBook Pro 16XJs  |  16 GB  |  AMD RYZEN 7 5800H  |  NVIDIA GFORCE RTX3050 4GB  |
+***
 
 # Autores  
 * [Christian Abad González](https://github.com/ChristianAbadGonzalez)
