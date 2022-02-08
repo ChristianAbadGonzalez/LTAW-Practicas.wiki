@@ -1,4 +1,7 @@
 # Portada  
+
+![](Portada.png)  
+
 Buenas usuari@s.  
 
 Yo soy Christian Abad González y te doy la bienvenida al repositorio de mis prácticas  
