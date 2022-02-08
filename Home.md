@@ -26,7 +26,9 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 * Nombre: Christian Abad González
 * Año de Nacimiento: 1998  
 * Dirección: M____L M___O A___O,  Nº_,  CP: 280__  
-* Contacto: 6****1405  
+* Contacto:  
+> Teléfono: 6****1405  
+> Correo Electrónico: christian.abadgonzalez@gmail.com    
 ***  
 # Redes Sociales  
 * Instagram: [@christianabaddj](https://www.instagram.com/christianabaddj/?hl=es)  
