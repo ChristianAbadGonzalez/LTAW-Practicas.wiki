@@ -27,11 +27,13 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 * Dirección: M____L M___O A___O,  Nº_,  CP: 280__  
 * Contacto: 6****1405  
 ***  
-# Dispositivo
+# Dispositivo  
+
 Con este dispositivo, he estado realizando todas mis prácticas:  
+
 |    FABRICANTE    |  MODELO  |  MEMORIA RAM  |  PROCESADOR  |  TARJETA GRÁFICA  |
 |------------------|----------|---------------|--------------|-------------------|
-|       ASUS       |  VivoBook Pro 16XJs  |  16 GB  |  AMD RYZEN 7 5800H  |  NVIDIA GFORCE RTX3050 4GB  |
+|       ASUS       |  VivoBook Pro 16X  |  16 GB  |  AMD RYZEN 7 5800H  |  NVIDIA GFORCE RTX3050 4GB  |
 ***
 
 # Autores  
