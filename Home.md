@@ -1,7 +1,8 @@
 # Portada  
 Buenas usuari@s.  
 
-Yo soy Christian Abad González y te doy la bienvenida al repositorio de mis prácticas de la asignatura de **Laboratorios de Tecnologías Audiovisuales en la Web (LTAW)**  
+Yo soy Christian Abad González y te doy la bienvenida al repositorio de mis prácticas  
+de la asignatura de **Laboratorios de Tecnologías Audiovisuales en la Web (LTAW)**  
 del **Grado de Ingeniería de Sistemas Audiovisuales y Multimedia (GISAM)** de la **Universidad Rey Juan Carlos de Madrid**.  
 
 Aquí te voy a dejar indicado mediante los procesos denominados **commits** todas y cada una de las actualizaciones-modificaciones que vaya haciendo  
