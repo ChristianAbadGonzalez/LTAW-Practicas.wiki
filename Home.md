@@ -17,6 +17,7 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 ***  
 # Índice
 * Curriculum Vitae (CV)  
+* Redes Sociales
 * Dispositivos  
 * Autores  
 * Licencias  
@@ -26,6 +27,10 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 * Año de Nacimiento: 1998  
 * Dirección: M____L M___O A___O,  Nº_,  CP: 280__  
 * Contacto: 6****1405  
+***  
+# Redes Sociales  
+* Instagram: [@christianabaddj](https://www.instagram.com/christianabaddj/?hl=es)  
+* LinkedIn: [Christian Abad González](https://www.linkedin.com/in/christian-abad-gonzalez-33b9bb19b/)  
 ***  
 # Dispositivo  
 
