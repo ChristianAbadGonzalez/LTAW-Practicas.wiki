@@ -1,8 +1,6 @@
-
-***
 # Índice de Prácticas  
 
-* PRÁCTICA 0  
+* [PRÁCTICA 0](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/tree/main/P0)  
 ***  
 
 > [PRUEBAS](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/tree/main/P0/PRUEBAS)  
