@@ -1,9 +1,15 @@
-Welcome to the LTAW-PRACTICAS-21-22 wiki!
+# Portada  
+Buenas usuari@s.  
 
-Bienvenido al repositorio de mis prácticas de la asignatura de  
-**Laboratorios de Tecnologías Audiovisuales en la Web (LTAW)** del  
-**Grado de Ingeniería de Sistemas Audiovisuales y Multimedia (GISAM)** de la  
-**Universidad Rey Juan Carlos de Madrid**.  
+Yo soy Christian Abad González y te doy la bienvenida al repositorio de mis prácticas de la asignatura de **Laboratorios de Tecnologías Audiovisuales en la Web (LTAW)**  
+del **Grado de Ingeniería de Sistemas Audiovisuales y Multimedia (GISAM)** de la **Universidad Rey Juan Carlos de Madrid**.  
+
+Aquí te voy a dejar indicado mediante los procesos denominados **commits** todas y cada una de las actualizaciones-modificaciones que vaya haciendo  
+en la realización de las prácticas.  
+
+Pero cuidado, esto a parte de estar en un servidor publico en esta plataforma de **Github**, pueden verlo también tus compañeros de clase y te servirá como una mera ilustración y veas que procesos de *markdown* que he utilizado, es decir, no me gustaría que copiaras mis archivos en tu repositorio local y los subieras tal cual modificando las cosas pertinentes, porque eso a parte de no ser ético, no te servirá para aprender y aquí estamos para cometer errores y solucionar esos errores y aprender.  
+
+Mi consejo y seguramente que también te lo diga tu profesor es que practicando e investigando seguro que aprenderás y te saldrán cosas chulas.  
 
 # Autores  
 * [Christian Abad González](https://github.com/ChristianAbadGonzalez)
@@ -11,5 +17,4 @@ Bienvenido al repositorio de mis prácticas de la asignatura de
 ![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P1/Wiki/Logo%20URJC-GSyC.png)  
 
 # Licencia  
-
 ![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P1/Wiki/attribution-share-alike-creative-commons-license.png)
