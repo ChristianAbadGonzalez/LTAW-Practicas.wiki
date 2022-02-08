@@ -14,6 +14,20 @@ todas y cada una de las actualizaciones-modificaciones que vaya haciendo en la r
 Pero cuidado, esto a parte de estar en un servidor publico en esta plataforma de **Github**, pueden verlo también tus compañeros de clase y te servirá como una mera ilustración y veas que procesos de *markdown* que he utilizado, es decir, no me gustaría que copiaras mis archivos en tu repositorio local y los subieras tal cual modificando las cosas pertinentes, porque eso a parte de no ser ético, no te servirá para aprender y aquí estamos para cometer errores y solucionar esos errores y aprender.  
 
 Mi consejo y seguramente que también te lo diga tu profesor es que practicando e investigando seguro que aprenderás y te saldrán cosas chulas.  
+***  
+# Índice
+* Curriculum Vitae (CV)  
+* Dispositivos  
+* Autores  
+* Licencias  
+***  
+# Curriculum Vitae (CV)
+* Nombre: Christian Abad González
+* Año de Nacimiento: 1998
+* Dirección: M****l M***o A****o, Nº**, CP: 280**
+* Contacto: 6****1405
+
+
 
 # Autores  
 * [Christian Abad González](https://github.com/ChristianAbadGonzalez)
