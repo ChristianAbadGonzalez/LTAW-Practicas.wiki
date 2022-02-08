@@ -24,7 +24,7 @@ Mi consejo y seguramente que también te lo diga tu profesor es que practicando 
 # Curriculum Vitae (CV)
 * Nombre: Christian Abad González
 * Año de Nacimiento: 1998
-* Dirección: M*****l M****o A****o, Nº**, CP: 280**
+* Dirección: M*****L M****O A****O, Nº***, CP: 280**
 * Contacto: 6****1405
 
 
