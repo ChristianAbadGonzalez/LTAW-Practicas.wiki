@@ -1,8 +1,13 @@
 # Índice de Prácticas  
 
-* Práctica 0  
-* Práctica 1  
-* Práctica 2  
-* Práctica 3  
-* Práctica 4  
-* Práctica 5    
+* PRÁCTICA 0  
+** PRUEBAS  
+*** [Prueba1.txt](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P0/PRUEBAS/Prueba1.txt)  
+*** [Prueba2.txt](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P0/PRUEBAS/Prueba2.txt)  
+*** [Prueba3.txt](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P0/PRUEBAS/Prueba3.txt)  
+
+* PRÁCTICA 1  
+* PRÁCTICA 2  
+* PRÁCTICA 3  
+* PRÁCTICA 4  
+* PRÁCTICA 5    
