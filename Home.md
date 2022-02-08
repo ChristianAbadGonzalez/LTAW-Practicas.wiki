@@ -1,6 +1,6 @@
 # Portada  
 
-![](Portada.png)  
+![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS/blob/main/P1/Wiki/Portada.png)  
 
 Buenas usuari@s.  
 
