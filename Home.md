@@ -5,8 +5,8 @@ Yo soy Christian Abad González y te doy la bienvenida al repositorio de mis pr�
 de la asignatura de **Laboratorios de Tecnologías Audiovisuales en la Web (LTAW)**  
 del **Grado de Ingeniería de Sistemas Audiovisuales y Multimedia (GISAM)** de la **Universidad Rey Juan Carlos de Madrid**.  
 
-Aquí te voy a dejar indicado mediante los procesos denominados **commits** todas y cada una de las actualizaciones-modificaciones  
-que vaya haciendo en la realización de las prácticas.  
+Aquí te voy a dejar indicado mediante los procesos denominados **commits**  
+todas y cada una de las actualizaciones-modificaciones que vaya haciendo en la realización de las prácticas.  
 
 Pero cuidado, esto a parte de estar en un servidor publico en esta plataforma de **Github**, pueden verlo también tus compañeros de clase y te servirá como una mera ilustración y veas que procesos de *markdown* que he utilizado, es decir, no me gustaría que copiaras mis archivos en tu repositorio local y los subieras tal cual modificando las cosas pertinentes, porque eso a parte de no ser ético, no te servirá para aprender y aquí estamos para cometer errores y solucionar esos errores y aprender.  
 
