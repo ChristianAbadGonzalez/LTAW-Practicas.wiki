@@ -4,9 +4,9 @@
 ***  
 * [PRÁCTICA 1](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/tree/main/P1)  
 ***  
-* PRÁCTICA 2  
-* PRÁCTICA 3  
-* PRÁCTICA 4  
-* PRÁCTICA 5  
- 
+* [PRÁCTICA 2](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/tree/main/P2)  
+*** 
+* [PRÁCTICA 3](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/tree/main/P3)  
+***  
+* [PRÁCTICA 4](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/tree/main/P4)  
 ***
