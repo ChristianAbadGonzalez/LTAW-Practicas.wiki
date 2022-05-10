@@ -1,5 +1,3 @@
-# Práctica 3 -- Chat Server  
-
 ![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS/blob/main/P1/Wiki/Portada.png)  
 
 # Índice
