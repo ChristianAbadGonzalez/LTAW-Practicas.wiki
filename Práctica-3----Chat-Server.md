@@ -5,9 +5,9 @@
     * Front End.  
     * Mejoras Introducidas.  
 
-  * Manual de Usuario.  
-  * Autor.  
-  * Licencia.  
+  * [Manual de Usuario](#Manual-de-Usuario).  
+  * [Autor](#autores).  
+  * [Licencia](#licencia).  
 
 # DOCUMENTACIÓN TÉCNICA  
 En esta práctica hemos realizado un Mini-Chat, para dicha práctica hemos implementado:  
