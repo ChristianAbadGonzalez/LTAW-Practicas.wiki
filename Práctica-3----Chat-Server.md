@@ -1,5 +1,6 @@
+![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS/blob/main/P1/Wiki/Portada.png) 
 # Índice
-  * Documentación Técnica.  
+  * [Documentación Técnica].  
     * Back End.  
     * Front End.  
     * Mejoras Introducidas.  
@@ -84,16 +85,16 @@ o bien copiando dicha url en tu navegador web:
 
 **http://localhost:9090/**  
 
-Podras ver un servidor web como este:  
+Podrás ver un servidor web como este:  
 
 ![](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/raw/main/P3/Chat/wiki/chat-1.png)
 
-Para poder acceder como usuario al chat, deberas introducir  
-un nick de usuario para que los demás usuarios que esten conectados puedan identificarte.  
+Para poder acceder como usuario al chat, deberás introducir  
+un nick de usuario para que los demás usuarios que estén conectados puedan identificarte.  
 
-Como puedes ver en la siguiente representacion:  
+Como puedes ver en la siguiente representación:  
 
-[Representación Visual](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/raw/main/P3/Chat/wiki/video.mp4)  
+[Video](https://github.com/ChristianAbadGonzalez/LTAW-Practicas/raw/main/P3/Chat/wiki/video.mp4)  
 
 El usuario podrá realizar peticiones al servidor con información varia, estas peticiones vendrán precedidas de / seguidas de un comando, los comandos aceptados son:
 
@@ -122,17 +123,25 @@ Para enviar mensajes se acepta:
 
 ## Tipos de mensaje:
 
-> hello: el mensaje que envia el cliente al servidor, con el nick que se quiere utilizar.  
+* **hello**: el mensaje que envía el cliente al servidor, con el nick que se quiere utilizar.  
 
-> welcome: mensaje que envia el servidor como respuesta al mensaje hello,  
-  si el nickname que envia el cliente no se repite.  
+* **welcome**: mensaje que envía el servidor como respuesta al mensaje hello,  
+  si el nickname que envía el cliente no se repite.  
 
-> used: mensaje que envia el servidor como respuesta al mensaje hello,  
-  si el nickname que envia el cliente se repite.  
+* **used**: mensaje que envía el servidor como respuesta al mensaje hello,  
+  si el nickname que envía el cliente se repite.  
 
-> msg: mensaje que envia el cliente al resto de clientes.  
+* **msg**: mensaje que envía el cliente al resto de clientes.  
 
-> cmd: mensaje para el uso de los comandos descritos arriba.  
+* **cmd**: mensaje para el uso de los comandos descritos arriba.  
 
-> disconnect: mensaje que envia el cliente al servidor cuando se desconecta,  
-  el servidor envia un mensaje msg a todos los clientes indicando su marcha.
+* **disconnect**: mensaje que envía el cliente al servidor cuando se desconecta,  
+  el servidor envía un mensaje msg a todos los clientes indicando su marcha.  
+
+# Autores  
+* [Christian Abad González](https://github.com/ChristianAbadGonzalez)
+
+![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P1/Wiki/Logo%20URJC-GSyC.png)  
+
+# Licencia  
+![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS-21-22/blob/main/P1/Wiki/attribution-share-alike-creative-commons-license.png)
