@@ -1,8 +1,7 @@
 ![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS/blob/main/P1/Wiki/Portada.png)  
 
 # Manual de Usuario  
-Estamos delante del servidor web de PC-MARKET, una tienda construida a partir de los conocimientos adquiridos en la **asignatura de LTAW**  
-y la investigación en profundidad de la aplicación de **Bootstrap**.  
+Estamos delante del servidor web de PC-MARKET, una tienda construida a partir de los conocimientos adquiridos en la **asignatura de LTAW** y la investigación en profundidad de la aplicación de **Bootstrap**.  
 
 Toda la tienda esta basada y construida pensado en aplicar **nodejs** como programa de ejecución del servidor web desde un terminal.  
 
