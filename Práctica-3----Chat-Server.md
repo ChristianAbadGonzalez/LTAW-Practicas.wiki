@@ -1,6 +1,6 @@
 ![](https://github.com/ChristianAbadGonzalez/LTAW-PRACTICAS/blob/main/P1/Wiki/Portada.png) 
 # Índice
-  * [Documentación Técnica].  
+  * [Documentación Técnica](#documentaci%C3%93n-t%C3%89cnica).  
     * Back End.  
     * Front End.  
     * Mejoras Introducidas.  
