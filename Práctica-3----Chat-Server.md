@@ -50,14 +50,14 @@ En esta práctica hemos realizado un Mini-Chat, para dicha práctica hemos imple
 
 **Cliente**
 
-En la parte del cliente hemos obtenido los elementos de la interfaz, hemos declarado la variable audio con el sonido que se reproducirá cada vez que llegue un mensaje y la variable user, que es el nombre del usuario que está en el chat, por defecto si no se introduce ningún nombre es **undefined**.
+En la parte del cliente hemos obtenido los elementos de la interfaz, por defecto si no se introduce ningún nombre es **undefined**.
 
 Después creamos el websocket, recibimos el mensaje, lo muestra por pantalla.  
 
 El envio de mensajes entre clientes esta implementados de las siguiente manera:  
 
- y ejecuta el sonido. Al pulsa intro, se envía mensaje al servidor y el mensaje actual se borra del display para seguir mandando mensajes.
-
+1. Botón **ENVIAR**.  
+2. Tecla **ENTER**.  
 
 ## MANUAL DE USUARIO  
 Ante de comenzar a realizar cualquier operación u ver el contenido de esta práctica,  
